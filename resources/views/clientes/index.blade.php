@@ -7,7 +7,7 @@
 @endif
 
     <div class="container py-4">
-        <h1>Lista de Clientes - SIADEMY</h1>
+        <h1>Lista de Clientes</h1>
         <a href="/clientes/create" class="btn btn-primary my-4">Crear Cliente</a>
     </div>
 
