@@ -8,7 +8,7 @@
 
     <div class="container py-4">
         <h1>Lista de Planes</h1>
-        <a href="/planes/create" class="btn btn-primary my-4">Crear Plan</a>
+        <a href="/planes/create" id="btn-crear" class="btn btn-primary my-4">Crear Plan</a>
     </div>
 
     <table class="table table-bordered">

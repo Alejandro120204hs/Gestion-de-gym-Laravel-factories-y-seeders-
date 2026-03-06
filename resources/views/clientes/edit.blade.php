@@ -57,7 +57,7 @@
 
 </select>
         </div>
-        <button type="submit" class="btn btn-primary">Actualizar Empleado</button>
+        <button type="submit" id="crear" class="btn btn-primary">Actualizar Empleado</button>
     </form>
    
 

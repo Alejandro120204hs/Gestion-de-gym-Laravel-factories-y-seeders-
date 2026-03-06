@@ -22,7 +22,7 @@
         
 
 
-        <button type="submit" class="btn btn-primary">Actualizar Plan</button>
+        <button type="submit" id="crear" class="btn btn-primary">Actualizar Plan</button>
     </form>
    
 

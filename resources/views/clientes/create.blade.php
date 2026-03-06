@@ -58,7 +58,7 @@
                 @endforeach
             </select>
         </div>
-        <button type="submit" class="btn btn-primary">Crear Cliente</button>
+        <button type="submit" id="crear" class="btn btn-primary">Crear Cliente</button>
 
      </form>
 @endsection

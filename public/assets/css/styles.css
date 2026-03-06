@@ -99,6 +99,10 @@ header h1 {
     animation: fadeInUp 0.6s ease-out;
 }
 
+.py-4{
+    display: flex;
+}
+
 /* ===== TABLAS MODERNAS ===== */
 .table {
     border-radius: 15px;
@@ -220,7 +224,24 @@ header h1 {
     transition: all 0.3s ease;
     border: none;
     box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+    
 }
+
+a#btn-crear {
+    position: relative;
+    right: -700px;
+    top: -10px;
+}
+
+button#crear {
+   
+    position: relative;
+    left: 50%;
+    transform: translateX(-50%);
+
+}
+
+
 
 .btn:hover {
     transform: translateY(-2px);
@@ -296,7 +317,7 @@ header h1 {
 footer {
     background: rgba(255, 255, 255, 0.1);
     backdrop-filter: blur(10px);
-    color: white;
+    color: black;
     padding: 1.5rem 0;
     margin-top: 3rem;
     border-top: 2px solid rgba(255, 255, 255, 0.2);
@@ -305,7 +326,7 @@ footer {
 footer p {
     margin: 0;
     font-weight: 500;
-    text-shadow: 1px 2px 4px rgba(0, 0, 0, 0.3);
+  
 }
 
 /* ===== ANIMACIONES ===== */
